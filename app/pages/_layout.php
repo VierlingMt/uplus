@@ -119,6 +119,7 @@ $helpData = class_exists('Help') ? [
       </div>
       <div style="margin-top:10px;font-size:11px;line-height:1.5;color:#8194b5" title="App entwickelt von Martin Vierling. Konzept des Wettbewerbs: Wirtschaftsjunioren Forchheim.">
         <?= copyright_html() ?>
+        <br><a href="<?= url('impressum') ?>" style="color:#8194b5">Impressum</a>
       </div>
     </div>
   </aside>

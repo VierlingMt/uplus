@@ -12,7 +12,7 @@ $route = (string) ($_GET['r'] ?? 'dashboard');
 
 // Oeffentliche Routen (ohne Login). Passkey-Endpunkte prüfen die Anmeldung
 // je Aktion selbst (login/login_options öffentlich, register* nur angemeldet).
-$public = ['login', 'confirm_email', 'passkey', 'share'];
+$public = ['login', 'confirm_email', 'passkey', 'share', 'impressum'];
 
 try {
     if (!in_array($route, $public, true)) {
@@ -82,6 +82,10 @@ try {
 
         case 'changelog':
             require APP_PATH . '/pages/changelog.php';
+            break;
+
+        case 'impressum':
+            require APP_PATH . '/pages/impressum.php';
             break;
 
         case 'admin':

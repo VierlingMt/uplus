@@ -47,6 +47,21 @@ $defaults = [
 
     // Upload-Limits
     'upload_max_bytes'  => 25 * 1024 * 1024, // 25 MB je Businessplan
+
+    // Impressum (§ 5 DDG) – öffentliche Pflichtangaben des Diensteanbieters.
+    // Kein Geheimnis, daher hier direkt pflegbar. Leere Felder werden auf der
+    // Impressum-Seite ausgeblendet; Anschrift/Telefon sind Pflicht.
+    'impressum' => [
+        'betreiber'   => 'Martin Vierling',      // Diensteanbieter (Name bzw. Firma)
+        'zusatz'      => '',                       // z. B. „vimatec" / Rechtsform (optional)
+        'strasse'     => '',                       // Straße + Hausnummer  (PFLICHT)
+        'plz_ort'     => '',                       // PLZ + Ort            (PFLICHT)
+        'land'        => 'Deutschland',
+        'email'       => 'mv@vimatec.de',
+        'telefon'     => '',                       // Telefonnummer        (PFLICHT)
+        'ust_id'      => '',                       // USt-IdNr. §27a UStG   (falls vorhanden)
+        'verantwortlich' => 'Martin Vierling',     // inhaltlich Verantwortlicher (§ 18 Abs. 2 MStV)
+    ],
 ];
 
 $local = __DIR__ . '/config.local.php';
