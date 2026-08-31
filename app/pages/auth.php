@@ -238,7 +238,8 @@ if (is_post()) {
       <p class="sub" style="margin-top:22px;font-size:11px;line-height:1.6;color:var(--muted,#8194b5)">
         <?= copyright_html() ?>.<br>
         Die App wurde von Martin Vierling entwickelt. Das Konzept des Wettbewerbs stammt
-        von den Wirtschaftsjunioren Forchheim.
+        von den Wirtschaftsjunioren Forchheim.<br>
+        <a href="<?= url('impressum') ?>" style="color:inherit">Impressum</a>
       </p>
     </div>
   </div>
