@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 // Anwendungsversion (bei relevanten Änderungen zusammen mit CHANGELOG.md pflegen).
 if (!defined('APP_VERSION')) {
-    define('APP_VERSION', '0.81.1');
+    define('APP_VERSION', '0.82.0');
 }
 
 $defaults = [
@@ -50,17 +50,19 @@ $defaults = [
 
     // Impressum (§ 5 DDG) – öffentliche Pflichtangaben des Diensteanbieters.
     // Kein Geheimnis, daher hier direkt pflegbar. Leere Felder werden auf der
-    // Impressum-Seite ausgeblendet; Anschrift/Telefon sind Pflicht.
+    // Impressum-Seite ausgeblendet.
     'impressum' => [
-        'betreiber'   => 'Martin Vierling',      // Diensteanbieter (Name bzw. Firma)
-        'zusatz'      => '',                       // z. B. „vimatec" / Rechtsform (optional)
-        'strasse'     => '',                       // Straße + Hausnummer  (PFLICHT)
-        'plz_ort'     => '',                       // PLZ + Ort            (PFLICHT)
-        'land'        => 'Deutschland',
-        'email'       => 'mv@vimatec.de',
-        'telefon'     => '',                       // Telefonnummer        (PFLICHT)
-        'ust_id'      => '',                       // USt-IdNr. §27a UStG   (falls vorhanden)
-        'verantwortlich' => 'Martin Vierling',     // inhaltlich Verantwortlicher (§ 18 Abs. 2 MStV)
+        'betreiber'       => 'vimatec GmbH',
+        'vertreten_durch' => 'Dipl.-Ing. Martin Vierling (Geschäftsführer)',
+        'strasse'         => 'Judenäcker 5',
+        'plz_ort'         => '91320 Ebermannstadt',
+        'land'            => 'Deutschland',
+        'telefon'         => '+49 9194 22966-0',
+        'telefax'         => '+49 9194 22966-66',
+        'email'           => 'info@vimatec.de',
+        'handelsregister' => 'HRB 8606',
+        'registergericht' => 'Forchheim',
+        'ust_id'          => 'DE308258900',        // USt-IdNr. § 27a UStG
     ],
 ];
 

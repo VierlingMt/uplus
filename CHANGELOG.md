@@ -7,6 +7,14 @@ die Versionierung folgt [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.82.0] - 2026-09-01
+### Hinzugefügt
+- **Impressum (§ 5 DDG):** Neue, öffentlich (ohne Anmeldung) erreichbare
+  Impressum-Seite unter `?r=impressum`, verlinkt im Footer der Seitenleiste und
+  auf der Anmeldeseite. Diensteanbieter ist die **vimatec GmbH** (Geschäftsführer,
+  Anschrift, Handelsregister, USt-IdNr., EU-Streitschlichtung). Die Angaben sind
+  zentral über `cfg('impressum')` in `config/config.php` pflegbar.
+
 ## [0.81.1] - 2026-07-19
 ### Behoben
 - **Ungestylte Formularfelder:** `input[type=url]`, `type=tel`, `type=search`,
